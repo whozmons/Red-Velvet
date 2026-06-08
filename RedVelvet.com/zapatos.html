@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Velvet | Zapatos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<div id="modalProducto" class="modal">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar">&times;</span>
+
+        <img id="modalImagen" src="" alt="">
+
+        <h2 id="modalNombre"></h2>
+
+        <p id="modalPrecio"></p>
+
+        <p id="modalDescripcion"></p>
+
+        <button id="btnAgregarCarrito" class="btn">
+            Agregar al carrito
+        </button>
+
+    </div>
+
+</div>
+
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <h1 class="logo">Red Velvet</h1>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+
+            <li class="dropdown">
+
+                <a href="#">Accesorios</a>
+
+                <ul class="submenu">
+                    <li><a href="carteras.html">Carteras</a></li>
+                    <li><a href="zapatos.html">Zapatos</a></li>
+                    <li><a href="accesorios.html">Otros Accesorios</a></li>
+                </ul>
+
+            </li>
+
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+        <li>
+          <a href="carrito.html">
+             🛒 <span id="contador">0</span>
+          </a>
+        </li>
+
+    </nav>
+</header>
+
+<section class="categoria">
+
+    <h2>Zapatos</h2>
+
+    <h3>Tacones</h3>
+
+    <div class="contenedor-productos">
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels1.webp"
+             data-nombre="Greenheels"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels1.webp" alt="">
+            <h4>Greenheels</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels2.webp"
+             data-nombre="Whiteheels"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels2.webp" alt="">
+            <h4>Whiteheels</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels3.webp"
+             data-nombre="Blueheels"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels3.webp" alt="">
+            <h4>Blueheels</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels4.webp"
+             data-nombre="Wineheels"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels4.webp" alt="">
+            <h4>Wineheels</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels5.webp"
+             data-nombre="Red Velvet"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels5.webp" alt="">
+            <h4>Red Velvet</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels6.webp"
+             data-nombre="Vampire Type"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels6.webp" alt="">
+            <h4>Vampire Type</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels7.webp"
+             data-nombre="Cutesy Type"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels7.webp" alt="">
+            <h4>Cutesy Type</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/tacones/heels8.webp9"
+             data-nombre="Normalish Vibe"
+             data-precio="RD$2,800"
+             data-descripcion="Tacón elegante para eventos especiales.">
+
+            <img src="img/zapatos/tacones/heels8.webp" alt="">
+            <h4>Normalish Vibe</h4>
+            <p>RD$2,800</p>
+
+        </div>
+
+    </div>
+
+    <h3>Botas</h3>
+
+    <div class="contenedor-productos">
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots1.webp"
+             data-nombre="Fur Boots"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots1.webp" alt="">
+            <h4>Fur Boots</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots2.webp"
+             data-nombre="Cowgirl Boot"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots2.webp" alt="">
+            <h4>Cowgirl Boots</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots3.webp"
+             data-nombre="Pink Socks"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots3.webp" alt="">
+            <h4>Pink Socks</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots4.webp"
+             data-nombre="Uggsish"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots4.webp" alt="">
+            <h4>Uggsish</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots5.webp"
+             data-nombre="Moonwalking"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots5.webp" alt="">
+            <h4>Moonwalking</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots6.webp"
+             data-nombre="Blackie ones"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots6.jpg" alt="">
+            <h4>Blackie ones</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/wenlcv.webp"
+             data-nombre="StarFur"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/wenlcv.webp" alt="">
+            <h4>StarFur</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+        <div class="producto"
+             data-imagen="img/zapatos/botas/boots8.webp"
+             data-nombre="Apocolipze"
+             data-precio="RD$3,200"
+             data-descripcion="Bota moderna y cómoda para cualquier ocasión.">
+
+            <img src="img/zapatos/botas/boots8.webp" alt="">
+            <h4>Apocolipze</h4>
+            <p>RD$3,200</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Red Velvet</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

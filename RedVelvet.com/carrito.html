@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Carrito | Red Velvet</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+        <h1 class="logo">Red Velvet</h1>
+
+        <ul class="menu">
+
+            <li><a href="index.html">Inicio</a></li>
+
+            <li class="dropdown">
+
+                <a href="#">Accesorios</a>
+
+                <ul class="submenu">
+                    <li><a href="carteras.html">Carteras</a></li>
+                    <li><a href="zapatos.html">Zapatos</a></li>
+                    <li><a href="accesorios.html">Otros Accesorios</a></li>
+                </ul>
+
+            </li>
+
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+        <li>
+          <a href="carrito.html">
+             🛒 <span id="contador">0</span>
+          </a>
+        </li>
+
+    </nav>
+    </header>
+
+    <main>
+
+        <div id="listaCarrito"></div>
+
+        <h2 id="total"></h2>
+
+        <button onclick="vaciarCarrito()">
+            Vaciar Carrito
+        </button>
+
+    </main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
